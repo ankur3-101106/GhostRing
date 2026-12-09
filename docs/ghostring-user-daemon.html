@@ -55,7 +55,7 @@
           <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
           <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         </button>
-        <a href="https://github.com/ankur/ghostring" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
+        <a href="https://github.com/ankur3-101106/GhostRing" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
         </a>
       </div>
@@ -289,10 +289,10 @@
   </div>
   <pre class="highlight-pre"><code><span class="c1"># ghostring/Cargo.toml</span>
 <span class="k">[dependencies]</span>
-<span class="n">tokio</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">version</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">&quot;1.38&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">features</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="p">[</span>
-<span class="w">    </span><span class="s2">&quot;full&quot;</span><span class="p">,</span><span class="w">        </span><span class="err">// Complete Tokio stack</span>
-<span class="w">    </span><span class="s2">&quot;rt-multi-thread&quot;</span><span class="err">,</span><span class="w"> </span><span class="err">//</span><span class="w"> </span><span class="n">Multi-threaded</span><span class="w"> </span><span class="n">runtime</span>
-<span class="w">    </span><span class="s2">&quot;macros&quot;</span><span class="err">,</span><span class="w">      </span><span class="err">//</span><span class="w"> </span><span class="n">for</span><span class="w"> </span><span class="n">async</span><span class="err">/</span><span class="n">await</span>
+<span class="n">tokio</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">version</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">"1.38"</span><span class="p">,</span><span class="w"> </span><span class="n">features</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="s2">"full"</span><span class="p">,</span><span class="w">        </span><span class="err">// Complete Tokio stack</span>
+<span class="w">    </span><span class="s2">"rt-multi-thread"</span><span class="err">,</span><span class="w"> </span><span class="err">//</span><span class="w"> </span><span class="n">Multi-threaded</span><span class="w"> </span><span class="n">runtime</span>
+<span class="w">    </span><span class="s2">"macros"</span><span class="err">,</span><span class="w">      </span><span class="err">//</span><span class="w"> </span><span class="n">for</span><span class="w"> </span><span class="n">async</span><span class="err">/</span><span class="n">await</span>
 <span class="err">]</span><span class="w"> </span><span class="err">}</span>
 </code></pre>
 </div>
@@ -316,10 +316,10 @@
 <span class="k">fn</span><span class="w"> </span><span class="nf">init_runtime</span><span class="p">()</span><span class="w"> </span><span class="p">-&gt;</span><span class="w"> </span><span class="nc">tokio</span><span class="p">::</span><span class="n">runtime</span><span class="p">::</span><span class="n">Runtime</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="n">Builder</span><span class="p">::</span><span class="n">new_multi_threaded</span><span class="p">()</span>
 <span class="w">        </span><span class="p">.</span><span class="n">worker_threads</span><span class="p">(</span><span class="n">num_cpus</span><span class="p">::</span><span class="n">get</span><span class="p">())</span><span class="w">  </span><span class="c1">// One thread per CPU</span>
-<span class="w">        </span><span class="p">.</span><span class="n">thread_name</span><span class="p">(</span><span class="s">&quot;ghostring-Worker&quot;</span><span class="p">)</span><span class="w"> </span><span class="c1">// Naming for debugging</span>
+<span class="w">        </span><span class="p">.</span><span class="n">thread_name</span><span class="p">(</span><span class="s">"ghostring-Worker"</span><span class="p">)</span><span class="w"> </span><span class="c1">// Naming for debugging</span>
 <span class="w">        </span><span class="p">.</span><span class="n">enable_all</span><span class="p">()</span><span class="w">                    </span><span class="c1">// Enable all Tokio features</span>
 <span class="w">        </span><span class="p">.</span><span class="n">build</span><span class="p">()</span>
-<span class="w">        </span><span class="p">.</span><span class="n">expect</span><span class="p">(</span><span class="s">&quot;Failed to create Tokio runtime&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="p">.</span><span class="n">expect</span><span class="p">(</span><span class="s">"Failed to create Tokio runtime"</span><span class="p">)</span>
 <span class="p">}</span>
 </code></pre>
 </div>
@@ -377,7 +377,7 @@
 <span class="w">        </span><span class="kd">let</span><span class="w"> </span><span class="n">num_cpus</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">num_cpus</span><span class="p">::</span><span class="n">get</span><span class="p">();</span>
 
 <span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="n">cpu</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="mi">0</span><span class="o">..</span><span class="n">num_cpus</span><span class="w"> </span><span class="p">{</span>
-<span class="w">            </span><span class="c1">// Try poll for this CPU&#39;s ring buffer</span>
+<span class="w">            </span><span class="c1">// Try poll for this CPU's ring buffer</span>
 <span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="kd">let</span><span class="w"> </span><span class="nb">Ok</span><span class="p">(</span><span class="n">len</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="bp">self</span><span class="p">.</span><span class="n">exec_events</span><span class="p">.</span><span class="n">try_poll</span><span class="p">(</span><span class="n">cpu</span><span class="p">,</span><span class="w"> </span><span class="o">|</span><span class="n">data</span><span class="o">|</span><span class="w"> </span><span class="p">{</span>
 <span class="w">                </span><span class="c1">// Callback: parse and queue event</span>
 <span class="w">                </span><span class="bp">self</span><span class="p">.</span><span class="n">process_event_data</span><span class="p">(</span><span class="n">data</span><span class="p">);</span>
@@ -483,7 +483,7 @@
 <span class="w">    </span><span class="c1">// 3. Log warning and continue</span>
 <span class="w">    </span><span class="c1">// 4. Increase buffer size via bpf_linker reconfig</span>
 
-<span class="w">    </span><span class="n">log</span><span class="p">::</span><span class="n">warn</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;Ring buffer full on CPU{}&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">cpu</span><span class="p">);</span>
+<span class="w">    </span><span class="n">log</span><span class="p">::</span><span class="n">warn</span><span class="o">!</span><span class="p">(</span><span class="s">"Ring buffer full on CPU{}"</span><span class="p">,</span><span class="w"> </span><span class="n">cpu</span><span class="p">);</span>
 <span class="p">}</span>
 </code></pre>
 </div>
@@ -569,15 +569,15 @@
 <span class="w">        </span><span class="k">match</span><span class="w"> </span><span class="bp">self</span><span class="w"> </span><span class="p">{</span>
 <span class="w">            </span><span class="n">Event</span><span class="p">::</span><span class="n">Execve</span><span class="p">(</span><span class="n">e</span><span class="p">)</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">{</span>
 <span class="w">                </span><span class="kd">let</span><span class="w"> </span><span class="n">cmd</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">String</span><span class="p">::</span><span class="n">from_utf8_lossy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">e</span><span class="p">.</span><span class="n">command</span><span class="p">[</span><span class="o">..</span><span class="p">])</span>
-<span class="w">                    </span><span class="p">.</span><span class="n">trim_end_matches</span><span class="p">(</span><span class="sc">&#39;\0&#39;</span><span class="p">);</span>
+<span class="w">                    </span><span class="p">.</span><span class="n">trim_end_matches</span><span class="p">(</span><span class="sc">'\0'</span><span class="p">);</span>
 <span class="w">                </span><span class="n">log</span><span class="p">::</span><span class="n">info</span><span class="o">!</span><span class="p">(</span>
-<span class="w">                    </span><span class="s">&quot;execve: pid={} uid={} comm={}&quot;</span><span class="p">,</span>
+<span class="w">                    </span><span class="s">"execve: pid={} uid={} comm={}"</span><span class="p">,</span>
 <span class="w">                    </span><span class="n">e</span><span class="p">.</span><span class="n">pid</span><span class="p">,</span><span class="w"> </span><span class="n">e</span><span class="p">.</span><span class="n">uid</span><span class="p">,</span><span class="w"> </span><span class="n">cmd</span>
 <span class="w">                </span><span class="p">);</span>
 <span class="w">            </span><span class="p">}</span>
 <span class="w">            </span><span class="n">Event</span><span class="p">::</span><span class="n">UidGid</span><span class="p">(</span><span class="n">e</span><span class="p">)</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">{</span>
 <span class="w">                </span><span class="n">log</span><span class="p">::</span><span class="n">info</span><span class="o">!</span><span class="p">(</span>
-<span class="w">                    </span><span class="s">&quot;uid_gid: pid={} uid={} gid={}&quot;</span><span class="p">,</span>
+<span class="w">                    </span><span class="s">"uid_gid: pid={} uid={} gid={}"</span><span class="p">,</span>
 <span class="w">                    </span><span class="cm">/* extract pid from context */</span><span class="p">,</span><span class="w"> </span><span class="n">e</span><span class="p">.</span><span class="n">uid</span><span class="p">,</span><span class="w"> </span><span class="n">e</span><span class="p">.</span><span class="n">gid</span>
 <span class="w">                </span><span class="p">);</span>
 <span class="w">            </span><span class="p">}</span>
@@ -594,11 +594,11 @@
 <span class="w">        </span><span class="k">match</span><span class="w"> </span><span class="bp">self</span><span class="w"> </span><span class="p">{</span>
 <span class="w">            </span><span class="n">Event</span><span class="p">::</span><span class="n">Execve</span><span class="p">(</span><span class="n">e</span><span class="p">)</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">{</span>
 <span class="w">                </span><span class="n">serde_json</span><span class="p">::</span><span class="n">json</span><span class="o">!</span><span class="p">({</span>
-<span class="w">                    </span><span class="s">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;execve&quot;</span><span class="p">,</span>
-<span class="w">                    </span><span class="s">&quot;pid&quot;</span><span class="p">:</span><span class="w"> </span><span class="nc">e</span><span class="p">.</span><span class="n">pid</span><span class="p">,</span>
-<span class="w">                    </span><span class="s">&quot;uid&quot;</span><span class="p">:</span><span class="w"> </span><span class="nc">e</span><span class="p">.</span><span class="n">uid</span><span class="p">,</span>
-<span class="w">                    </span><span class="s">&quot;comm&quot;</span><span class="p">:</span><span class="w"> </span><span class="nb">String</span><span class="p">::</span><span class="n">from_utf8_lossy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">e</span><span class="p">.</span><span class="n">command</span><span class="p">[</span><span class="o">..</span><span class="p">]).</span><span class="n">trim_end_matches</span><span class="p">(</span><span class="sc">&#39;\0&#39;</span><span class="p">),</span>
-<span class="w">                    </span><span class="s">&quot;timestamp&quot;</span><span class="p">:</span><span class="w"> </span><span class="nc">e</span><span class="p">.</span><span class="n">timestamp</span><span class="p">,</span>
+<span class="w">                    </span><span class="s">"type"</span><span class="p">:</span><span class="w"> </span><span class="s">"execve"</span><span class="p">,</span>
+<span class="w">                    </span><span class="s">"pid"</span><span class="p">:</span><span class="w"> </span><span class="nc">e</span><span class="p">.</span><span class="n">pid</span><span class="p">,</span>
+<span class="w">                    </span><span class="s">"uid"</span><span class="p">:</span><span class="w"> </span><span class="nc">e</span><span class="p">.</span><span class="n">uid</span><span class="p">,</span>
+<span class="w">                    </span><span class="s">"comm"</span><span class="p">:</span><span class="w"> </span><span class="nb">String</span><span class="p">::</span><span class="n">from_utf8_lossy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">e</span><span class="p">.</span><span class="n">command</span><span class="p">[</span><span class="o">..</span><span class="p">]).</span><span class="n">trim_end_matches</span><span class="p">(</span><span class="sc">'\0'</span><span class="p">),</span>
+<span class="w">                    </span><span class="s">"timestamp"</span><span class="p">:</span><span class="w"> </span><span class="nc">e</span><span class="p">.</span><span class="n">timestamp</span><span class="p">,</span>
 <span class="w">                </span><span class="p">})</span>
 <span class="w">            </span><span class="p">}</span>
 <span class="w">            </span><span class="c1">// ... other variants</span>
@@ -623,25 +623,25 @@
   </div>
   <pre class="highlight-pre"><code><span class="k">use</span><span class="w"> </span><span class="n">clap</span><span class="p">::{</span><span class="n">App</span><span class="p">,</span><span class="w"> </span><span class="n">Arg</span><span class="p">,</span><span class="w"> </span><span class="n">Subcommand</span><span class="p">};</span>
 
-<span class="k">fn</span><span class="w"> </span><span class="nf">build_cli</span><span class="p">()</span><span class="w"> </span><span class="p">-&gt;</span><span class="w"> </span><span class="nc">App</span><span class="o">&lt;&#39;</span><span class="nb">static</span><span class="p">,</span><span class="w"> </span><span class="o">&#39;</span><span class="nb">static</span><span class="o">&gt;</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="n">App</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">&quot;GhostRing&quot;</span><span class="p">)</span>
-<span class="w">        </span><span class="p">.</span><span class="n">version</span><span class="p">(</span><span class="s">&quot;0.1.0&quot;</span><span class="p">)</span>
-<span class="w">        </span><span class="p">.</span><span class="n">about</span><span class="p">(</span><span class="s">&quot;Linux security observability daemon via eBPF&quot;</span><span class="p">)</span>
+<span class="k">fn</span><span class="w"> </span><span class="nf">build_cli</span><span class="p">()</span><span class="w"> </span><span class="p">-&gt;</span><span class="w"> </span><span class="nc">App</span><span class="o">&lt;'</span><span class="nb">static</span><span class="p">,</span><span class="w"> </span><span class="o">'</span><span class="nb">static</span><span class="o">&gt;</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">App</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">"GhostRing"</span><span class="p">)</span>
+<span class="w">        </span><span class="p">.</span><span class="n">version</span><span class="p">(</span><span class="s">"0.1.0"</span><span class="p">)</span>
+<span class="w">        </span><span class="p">.</span><span class="n">about</span><span class="p">(</span><span class="s">"Linux security observability daemon via eBPF"</span><span class="p">)</span>
 <span class="w">        </span><span class="p">.</span><span class="n">arg</span><span class="p">(</span>
-<span class="w">            </span><span class="n">Arg</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">&quot;verbose&quot;</span><span class="p">)</span>
-<span class="w">                </span><span class="p">.</span><span class="n">short</span><span class="p">(</span><span class="sc">&#39;v&#39;</span><span class="p">)</span>
-<span class="w">                </span><span class="p">.</span><span class="n">long</span><span class="p">(</span><span class="s">&quot;verbose&quot;</span><span class="p">)</span>
-<span class="w">                </span><span class="p">.</span><span class="n">help</span><span class="p">(</span><span class="s">&quot;Set verbose logging&quot;</span><span class="p">),</span>
+<span class="w">            </span><span class="n">Arg</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">"verbose"</span><span class="p">)</span>
+<span class="w">                </span><span class="p">.</span><span class="n">short</span><span class="p">(</span><span class="sc">'v'</span><span class="p">)</span>
+<span class="w">                </span><span class="p">.</span><span class="n">long</span><span class="p">(</span><span class="s">"verbose"</span><span class="p">)</span>
+<span class="w">                </span><span class="p">.</span><span class="n">help</span><span class="p">(</span><span class="s">"Set verbose logging"</span><span class="p">),</span>
 <span class="w">        </span><span class="p">)</span>
 <span class="w">        </span><span class="p">.</span><span class="n">arg</span><span class="p">(</span>
-<span class="w">            </span><span class="n">Arg</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">&quot;json&quot;</span><span class="p">)</span>
-<span class="w">                </span><span class="p">.</span><span class="n">short</span><span class="p">(</span><span class="sc">&#39;j&#39;</span><span class="p">)</span>
-<span class="w">                </span><span class="p">.</span><span class="n">long</span><span class="p">(</span><span class="s">&quot;json&quot;</span><span class="p">)</span>
-<span class="w">                </span><span class="p">.</span><span class="n">help</span><span class="p">(</span><span class="s">&quot;Output events as JSON&quot;</span><span class="p">),</span>
+<span class="w">            </span><span class="n">Arg</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">"json"</span><span class="p">)</span>
+<span class="w">                </span><span class="p">.</span><span class="n">short</span><span class="p">(</span><span class="sc">'j'</span><span class="p">)</span>
+<span class="w">                </span><span class="p">.</span><span class="n">long</span><span class="p">(</span><span class="s">"json"</span><span class="p">)</span>
+<span class="w">                </span><span class="p">.</span><span class="n">help</span><span class="p">(</span><span class="s">"Output events as JSON"</span><span class="p">),</span>
 <span class="w">        </span><span class="p">)</span>
 <span class="w">        </span><span class="p">.</span><span class="n">subcommand</span><span class="p">(</span>
-<span class="w">            </span><span class="n">Subcommand</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">&quot;attach&quot;</span><span class="p">)</span>
-<span class="w">                </span><span class="p">.</span><span class="n">about</span><span class="p">(</span><span class="s">&quot;Attach eBPF programs to kernel probes&quot;</span><span class="p">),</span>
+<span class="w">            </span><span class="n">Subcommand</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">"attach"</span><span class="p">)</span>
+<span class="w">                </span><span class="p">.</span><span class="n">about</span><span class="p">(</span><span class="s">"Attach eBPF programs to kernel probes"</span><span class="p">),</span>
 <span class="w">        </span><span class="p">)</span>
 <span class="p">}</span>
 </code></pre>
@@ -760,7 +760,7 @@ sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </sp
 
 <span class="w">    </span><span class="c1">// Parse environment filter</span>
 <span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">env_filter</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EnvFilter</span><span class="p">::</span><span class="n">try_from_default_env</span><span class="p">()</span>
-<span class="w">        </span><span class="p">.</span><span class="n">or_else</span><span class="p">(</span><span class="o">|</span><span class="n">_</span><span class="o">|</span><span class="w"> </span><span class="n">EnvFilter</span><span class="p">::</span><span class="n">try_new</span><span class="p">(</span><span class="s">&quot;info&quot;</span><span class="p">))</span>
+<span class="w">        </span><span class="p">.</span><span class="n">or_else</span><span class="p">(</span><span class="o">|</span><span class="n">_</span><span class="o">|</span><span class="w"> </span><span class="n">EnvFilter</span><span class="p">::</span><span class="n">try_new</span><span class="p">(</span><span class="s">"info"</span><span class="p">))</span>
 <span class="w">        </span><span class="p">.</span><span class="n">unwrap</span><span class="p">();</span>
 
 <span class="w">    </span><span class="c1">// Combine and install</span>
@@ -819,7 +819,7 @@ sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </sp
       <span class="copy-text">Copy</span>
     </button>
   </div>
-  <pre class="highlight-pre"><code><span class="p">{</span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="s2">&quot;execve&quot;</span><span class="p">,</span><span class="nt">&quot;pid&quot;</span><span class="p">:</span><span class="mi">1234</span><span class="p">,</span><span class="nt">&quot;uid&quot;</span><span class="p">:</span><span class="mi">0</span><span class="p">,</span><span class="nt">&quot;comm&quot;</span><span class="p">:</span><span class="s2">&quot;sudo&quot;</span><span class="p">,</span><span class="nt">&quot;timestamp&quot;</span><span class="p">:</span><span class="mi">1705312245</span><span class="p">}</span>
+  <pre class="highlight-pre"><code><span class="p">{</span><span class="nt">"type"</span><span class="p">:</span><span class="s2">"execve"</span><span class="p">,</span><span class="nt">"pid"</span><span class="p">:</span><span class="mi">1234</span><span class="p">,</span><span class="nt">"uid"</span><span class="p">:</span><span class="mi">0</span><span class="p">,</span><span class="nt">"comm"</span><span class="p">:</span><span class="s2">"sudo"</span><span class="p">,</span><span class="nt">"timestamp"</span><span class="p">:</span><span class="mi">1705312245</span><span class="p">}</span>
 </code></pre>
 </div>
 <h3 id="tracing-integration">Tracing Integration <a href="#tracing-integration" class="heading-anchor" aria-label="Permalink to Tracing Integration">#</a></h3>
@@ -838,15 +838,15 @@ sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </sp
   <pre class="highlight-pre"><code><span class="k">use</span><span class="w"> </span><span class="n">tracing</span><span class="p">::{</span><span class="n">info</span><span class="p">,</span><span class="w"> </span><span class="n">warn</span><span class="p">,</span><span class="w"> </span><span class="n">error</span><span class="p">,</span><span class="w"> </span><span class="n">debug</span><span class="p">};</span>
 
 <span class="c1">// Structured logging with fields</span>
-<span class="n">info</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;execve event&quot;</span><span class="p">,</span><span class="w"> </span>
+<span class="n">info</span><span class="o">!</span><span class="p">(</span><span class="s">"execve event"</span><span class="p">,</span><span class="w"> </span>
 <span class="w">    </span><span class="n">pid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">event</span><span class="p">.</span><span class="n">pid</span><span class="p">,</span><span class="w"> </span>
 <span class="w">    </span><span class="n">uid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">event</span><span class="p">.</span><span class="n">uid</span><span class="p">,</span><span class="w"> </span>
 <span class="w">    </span><span class="n">comm</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">%</span><span class="n">event</span><span class="p">.</span><span class="n">command_str</span><span class="p">,</span>
-<span class="w">    </span><span class="n">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;success&quot;</span>
+<span class="w">    </span><span class="n">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"success"</span>
 <span class="p">);</span>
 
 <span class="c1">// Error with context</span>
-<span class="n">error</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;failed to poll ring buffer&quot;</span><span class="p">,</span><span class="w"> </span>
+<span class="n">error</span><span class="o">!</span><span class="p">(</span><span class="s">"failed to poll ring buffer"</span><span class="p">,</span><span class="w"> </span>
 <span class="w">    </span><span class="n">cpu</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">cpu_idx</span><span class="p">,</span><span class="w"> </span>
 <span class="w">    </span><span class="n">error</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">%</span><span class="n">err</span><span class="p">,</span>
 <span class="w">    </span><span class="n">retry_after_ms</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5000</span>
@@ -882,7 +882,7 @@ sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </sp
 <span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">_</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">tokio</span><span class="p">::</span><span class="n">signal</span><span class="p">::</span><span class="n">ctrl_c</span><span class="p">().</span><span class="k">await</span><span class="p">;</span>
 
 <span class="w">    </span><span class="c1">// Graceful shutdown</span>
-<span class="w">    </span><span class="n">log</span><span class="p">::</span><span class="n">info</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;Received shutdown signal, stopping...&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="n">log</span><span class="p">::</span><span class="n">info</span><span class="o">!</span><span class="p">(</span><span class="s">"Received shutdown signal, stopping..."</span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// Stop the poller</span>
 <span class="w">    </span><span class="n">poll_task</span><span class="p">.</span><span class="n">abort</span><span class="p">();</span>
@@ -890,7 +890,7 @@ sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </sp
 <span class="w">    </span><span class="c1">// Unload eBPF programs</span>
 <span class="w">    </span><span class="n">daemon</span><span class="p">.</span><span class="n">unload_ebpf</span><span class="p">().</span><span class="k">await</span><span class="o">?</span><span class="p">;</span>
 
-<span class="w">    </span><span class="n">log</span><span class="p">::</span><span class="n">info</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;GhostRing daemon stopped gracefully&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="n">log</span><span class="p">::</span><span class="n">info</span><span class="o">!</span><span class="p">(</span><span class="s">"GhostRing daemon stopped gracefully"</span><span class="p">);</span>
 
 <span class="w">    </span><span class="nb">Ok</span><span class="p">(())</span>
 <span class="p">}</span>
@@ -1066,7 +1066,7 @@ sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </sp
 
 <span class="w">        </span><span class="kd">let</span><span class="w"> </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sched_setaffinity</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">cpuset</span><span class="p">.</span><span class="n">size</span><span class="p">(),</span><span class="w"> </span><span class="o">&amp;</span><span class="n">cpuset</span><span class="p">);</span>
 <span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="n">ret</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">{</span>
-<span class="w">            </span><span class="nb">Err</span><span class="p">(</span><span class="fm">format!</span><span class="p">(</span><span class="s">&quot;Failed to set CPU affinity: {}&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="p">::</span><span class="n">io</span><span class="p">::</span><span class="n">Error</span><span class="p">::</span><span class="n">last</span><span class="p">().</span><span class="n">raw_os_error</span><span class="p">().</span><span class="n">unwrap_or</span><span class="p">(</span><span class="mi">0</span><span class="p">)))</span>
+<span class="w">            </span><span class="nb">Err</span><span class="p">(</span><span class="fm">format!</span><span class="p">(</span><span class="s">"Failed to set CPU affinity: {}"</span><span class="p">,</span><span class="w"> </span><span class="n">std</span><span class="p">::</span><span class="n">io</span><span class="p">::</span><span class="n">Error</span><span class="p">::</span><span class="n">last</span><span class="p">().</span><span class="n">raw_os_error</span><span class="p">().</span><span class="n">unwrap_or</span><span class="p">(</span><span class="mi">0</span><span class="p">)))</span>
 <span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
 <span class="w">            </span><span class="nb">Ok</span><span class="p">(())</span>
 <span class="w">        </span><span class="p">}</span>
@@ -1154,11 +1154,11 @@ No intermediate buffers or clones
 <span class="w">    </span><span class="k">use</span><span class="w"> </span><span class="n">tide_prometheus</span><span class="p">::</span><span class="n">PrometheusMetricsMiddleware</span><span class="p">;</span>
 
 <span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="k">mut</span><span class="w"> </span><span class="n">server</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Server</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="n">addr</span><span class="p">);</span>
-<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">metrics_middleware</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">PrometheusMetricsMiddleware</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">&quot;ghostring&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">metrics</span><span class="p">);</span>
+<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">metrics_middleware</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">PrometheusMetricsMiddleware</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">"ghostring"</span><span class="p">,</span><span class="w"> </span><span class="n">metrics</span><span class="p">);</span>
 <span class="w">    </span><span class="n">server</span><span class="p">.</span><span class="n">with</span><span class="p">(</span><span class="n">metrics_middleware</span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// GET /metrics endpoint</span>
-<span class="w">    </span><span class="n">server</span><span class="p">.</span><span class="n">get</span><span class="p">(</span><span class="s">&quot;/metrics&quot;</span><span class="p">,</span><span class="w"> </span><span class="o">|</span><span class="n">_</span><span class="o">|</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="k">move</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">metrics_middleware</span><span class="p">.</span><span class="n">response</span><span class="p">()</span><span class="w"> </span><span class="p">});</span>
+<span class="w">    </span><span class="n">server</span><span class="p">.</span><span class="n">get</span><span class="p">(</span><span class="s">"/metrics"</span><span class="p">,</span><span class="w"> </span><span class="o">|</span><span class="n">_</span><span class="o">|</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="k">move</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">metrics_middleware</span><span class="p">.</span><span class="n">response</span><span class="p">()</span><span class="w"> </span><span class="p">});</span>
 
 <span class="w">    </span><span class="n">server</span><span class="p">.</span><span class="n">serve</span><span class="p">().</span><span class="k">await</span><span class="p">;</span>
 <span class="p">}</span>
@@ -1229,7 +1229,7 @@ No intermediate buffers or clones
 <span class="w">        </span><span class="n">tracing_subscriber</span><span class="p">::</span><span class="n">fmt</span><span class="p">::</span><span class="n">Subscriber</span><span class="p">::</span><span class="n">builder</span><span class="p">()</span>
 <span class="w">            </span><span class="p">.</span><span class="n">with_max_level</span><span class="p">(</span><span class="n">LevelFilter</span><span class="p">::</span><span class="n">Debug</span><span class="p">)</span>
 <span class="w">            </span><span class="p">.</span><span class="n">finish</span><span class="p">()</span>
-<span class="w">    </span><span class="p">).</span><span class="n">expect</span><span class="p">(</span><span class="s">&quot;Failed to set tracing subscriber&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">).</span><span class="n">expect</span><span class="p">(</span><span class="s">"Failed to set tracing subscriber"</span><span class="p">);</span>
 <span class="p">}</span>
 </code></pre>
 </div>
@@ -1248,12 +1248,12 @@ No intermediate buffers or clones
   </div>
   <pre class="highlight-pre"><code><span class="c1">// In Cargo.toml (dev dependency)</span>
 <span class="p">[</span><span class="n">dependencies</span><span class="p">.</span><span class="n">dev</span><span class="p">]</span>
-<span class="n">tracing</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;0.1.38&quot;</span>
-<span class="n">tracing</span><span class="o">-</span><span class="n">subscriber</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;0.3.17&quot;</span>
+<span class="n">tracing</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"0.1.38"</span>
+<span class="n">tracing</span><span class="o">-</span><span class="n">subscriber</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"0.3.17"</span>
 
 <span class="c1">// Setup panic handler</span>
 <span class="k">fn</span><span class="w"> </span><span class="nf">panic_hook</span><span class="p">(</span><span class="n">info</span><span class="p">:</span><span class="w"> </span><span class="kp">&amp;</span><span class="nc">std</span><span class="p">::</span><span class="n">panic</span><span class="p">::</span><span class="n">PanicInfo</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="n">error</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;GhostRing panicked: {:?}&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">info</span><span class="p">);</span>
+<span class="w">    </span><span class="n">error</span><span class="o">!</span><span class="p">(</span><span class="s">"GhostRing panicked: {:?}"</span><span class="p">,</span><span class="w"> </span><span class="n">info</span><span class="p">);</span>
 <span class="w">    </span><span class="n">std</span><span class="p">::</span><span class="n">process</span><span class="p">::</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span>
 <span class="p">}</span>
 </code></pre>

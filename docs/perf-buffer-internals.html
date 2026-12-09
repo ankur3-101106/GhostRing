@@ -55,7 +55,7 @@
           <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
           <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         </button>
-        <a href="https://github.com/ankur/ghostring" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
+        <a href="https://github.com/ankur3-101106/GhostRing" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
         </a>
       </div>
@@ -460,7 +460,7 @@
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="c1">// Ring buffer data layout per CPU</span>
-<span class="c1">// mmap&#39;d into user space</span>
+<span class="c1">// mmap'd into user space</span>
 
 <span class="c1">// Per-CPU layout (simplified):</span>
 <span class="o">|</span><span class="w"> </span><span class="n">Event</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">Event</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="p">...</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">Event</span><span class="w"> </span><span class="n">N</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">Padding</span><span class="w"> </span><span class="o">|</span>
@@ -648,7 +648,7 @@
   <pre class="highlight-pre"><code><span class="c1">// Pseudocode: GhostRing daemon poll loop</span>
 
 <span class="k">fn</span><span class="w"> </span><span class="nf">poll_ring_buffer</span><span class="p">(</span><span class="n">ring_buffer</span><span class="p">:</span><span class="w"> </span><span class="kp">&amp;</span><span class="nc">PerfEventArray</span><span class="p">)</span><span class="w"> </span><span class="p">-&gt;</span><span class="w"> </span><span class="nb">Result</span><span class="o">&lt;</span><span class="kt">usize</span><span class="p">,</span><span class="w"> </span><span class="n">aya</span><span class="p">::</span><span class="n">Error</span><span class="o">&gt;</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="c1">// 1. Try to poll each CPU&#39;s ring buffer</span>
+<span class="w">    </span><span class="c1">// 1. Try to poll each CPU's ring buffer</span>
 <span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="k">mut</span><span class="w"> </span><span class="n">total_events</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
 
 <span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="n">cpu</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="mi">0</span><span class="o">..</span><span class="n">num_cpus</span><span class="w"> </span><span class="p">{</span>
@@ -661,7 +661,7 @@
 <span class="w">            </span><span class="nb">Ok</span><span class="p">(</span><span class="n">len</span><span class="p">)</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">total_events</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">len</span><span class="p">,</span>
 <span class="w">            </span><span class="nb">Err</span><span class="p">(</span><span class="n">e</span><span class="p">)</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">{</span>
 <span class="w">                </span><span class="c1">// Handle error (buffer full, etc.)</span>
-<span class="w">                </span><span class="n">log</span><span class="p">::</span><span class="n">warn</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;Poll error on CPU{}: {:?}&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">cpu</span><span class="p">,</span><span class="w"> </span><span class="n">e</span><span class="p">);</span>
+<span class="w">                </span><span class="n">log</span><span class="p">::</span><span class="n">warn</span><span class="o">!</span><span class="p">(</span><span class="s">"Poll error on CPU{}: {:?}"</span><span class="p">,</span><span class="w"> </span><span class="n">cpu</span><span class="p">,</span><span class="w"> </span><span class="n">e</span><span class="p">);</span>
 <span class="w">            </span><span class="p">}</span>
 <span class="w">        </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
@@ -836,7 +836,7 @@ Byte 80-119: Third event
 <span class="c1">// But head/tail updates need synchronization</span>
 
 <span class="c1">// Kernel side (producer - eBPF program):</span>
-<span class="c1">// - Local per-CPU variables, no lock needed for own CPU&#39;s buffer</span>
+<span class="c1">// - Local per-CPU variables, no lock needed for own CPU's buffer</span>
 <span class="c1">// - SMP barriers via smp_wmb() / smp_rmb()</span>
 
 <span class="c1">// User side (consumer - Tokio daemon):</span>
@@ -904,7 +904,7 @@ Byte 80-119: Third event
   </div>
   <pre class="highlight-pre"><code><span class="c1">// Map definition with max_entries (affects buffer size)</span>
 <span class="k">static</span><span class="w"> </span><span class="n">EXEC_EVENTS</span><span class="p">:</span><span class="w"> </span><span class="nc">PerfEventArray</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">PerfEventArray</span><span class="p">::</span><span class="n">new</span><span class="p">(</span>
-<span class="w">    </span><span class="s">b&quot;exec_events</span><span class="se">\0</span><span class="s">&quot;</span><span class="p">.</span><span class="n">as_ptr</span><span class="p">()</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="o">*</span><span class="k">const</span><span class="w"> </span><span class="n">c_char</span><span class="p">,</span>
+<span class="w">    </span><span class="s">b"exec_events</span><span class="se">\0</span><span class="s">"</span><span class="p">.</span><span class="n">as_ptr</span><span class="p">()</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="o">*</span><span class="k">const</span><span class="w"> </span><span class="n">c_char</span><span class="p">,</span>
 <span class="p">);</span>
 
 <span class="c1">// max_entries is implicitly per-CPU</span>
@@ -969,10 +969,10 @@ Byte 80-119: Third event
 
 <span class="c1">// 1. Map is created via PerfEventArray::new()</span>
 <span class="c1">// 2. Aya maps the buffer automatically via aya-poll</span>
-<span class="c1">// 3. User gets file descriptors for each CPU&#39;s buffer</span>
+<span class="c1">// 3. User gets file descriptors for each CPU's buffer</span>
 
 <span class="c1">// The file descriptors point to perf_event_fd structures</span>
-<span class="c1">// which back the mmap&#39;d ring buffer</span>
+<span class="c1">// which back the mmap'd ring buffer</span>
 
 <span class="c1">// Usage in aya-poll:</span>
 <span class="k">use</span><span class="w"> </span><span class="n">aya_poll</span><span class="p">::</span><span class="n">BpfPoller</span><span class="p">;</span>
@@ -980,7 +980,7 @@ Byte 80-119: Third event
 <span class="kd">let</span><span class="w"> </span><span class="n">poller</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BpfPoller</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="o">&amp;</span><span class="n">exec_events</span><span class="p">,</span><span class="w"> </span><span class="o">|</span><span class="n">data</span><span class="p">:</span><span class="w"> </span><span class="kp">&amp;</span><span class="p">[</span><span class="kt">u8</span><span class="p">]</span><span class="o">|</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="c1">// Called when data available on any CPU</span>
 <span class="w">    </span><span class="n">handle_exec_events</span><span class="p">(</span><span class="n">data</span><span class="p">);</span>
-<span class="p">}).</span><span class="n">expect</span><span class="p">(</span><span class="s">&quot;poller init&quot;</span><span class="p">);</span>
+<span class="p">}).</span><span class="n">expect</span><span class="p">(</span><span class="s">"poller init"</span><span class="p">);</span>
 
 <span class="c1">// poller.run() starts the Tokio timer loop</span>
 <span class="c1">// No manual fd management needed</span>
@@ -1280,7 +1280,7 @@ Byte 80-119: Third event
     </button>
   </div>
   <pre class="highlight-pre"><code>┌─────────────────────────────────────────────────────────────────────┐
-│ User-Space Memory (mmap&#39;d from perf buffer)                        │
+│ User-Space Memory (mmap'd from perf buffer)                        │
 ├─────────────────────────────────────────────────────────────────────┤
 │ 96 bytes: Perf buffer header (head, tail, metadata, etc.)          │
 ├─────────────────────────────────────────────────────────────────────┤

@@ -1069,7 +1069,7 @@ window.GHOSTRING_SEARCH_INDEX = [
         "id": "related-documentation"
       }
     ],
-    "excerpt": "ghostring User-Space Daemon Deep Dive # Tokio Async Architecture # The ghostring user-space daemon is built on Tokio , the asynchronous runtime for Rust. This section covers the deep architectural patterns used. Runtime Configuration # TOML Copied! Copy # ghostring/Cargo.toml [dependencies] tokio = { version = &quot;1.38&quot; , features = [ &quot;full&quot; , // Complete Tokio stack &quot;rt-mult"
+    "excerpt": "ghostring User-Space Daemon Deep Dive # Tokio Async Architecture # The ghostring user-space daemon is built on Tokio , the asynchronous runtime for Rust. This section covers the deep architectural patterns used. Runtime Configuration # TOML Copied! Copy # ghostring/Cargo.toml [dependencies] tokio = { version = \"1.38\" , features = [ \"full\" , // Complete Tokio stack \"rt-multi-thread\" , // Multi-thre"
   },
   {
     "title": "Security Requirements and Concerns for GhostRing",
@@ -1377,7 +1377,7 @@ window.GHOSTRING_SEARCH_INDEX = [
         "id": "related-documentation"
       }
     ],
-    "excerpt": "GhostRing Build System and Workspace Deep Dive # Workspace Structure and Cargo Configuration # Root Cargo.toml # TOML Copied! Copy # /home/ankur/git/ghostring/Cargo.toml [workspace] members = [ &quot;ghostring-common&quot; , &quot;ghostring-ebpf&quot; , &quot;ghostring&quot; , ] resolve = &quot;lowest&quot; // or &quot;highest&quot; depending on dependency needs Member Crate Structure # Member Pat"
+    "excerpt": "GhostRing Build System and Workspace Deep Dive # Workspace Structure and Cargo Configuration # Root Cargo.toml # TOML Copied! Copy # /home/ankur/git/ghostring/Cargo.toml [workspace] members = [ \"ghostring-common\" , \"ghostring-ebpf\" , \"ghostring\" , ] resolve = \"lowest\" // or \"highest\" depending on dependency needs Member Crate Structure # Member Path crate-type Purpose ghostring-common ghostring-co"
   },
   {
     "title": "GhostRing Testing Strategy Deep Dive",

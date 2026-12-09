@@ -55,7 +55,7 @@
           <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
           <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         </button>
-        <a href="https://github.com/ankur/ghostring" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
+        <a href="https://github.com/ankur3-101106/GhostRing" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
         </a>
       </div>
@@ -317,7 +317,7 @@
 │  │                                                          │ │ │
 │  │  - Hooks system APIs (hooked by malware)                 │ │ │
 │  │  - Polls /proc filesystem (modifiable by rootkit)        │ │ │
-│  │  - Can be detected/evasion&#39;d                             │ │ │
+│  │  - Can be detected/evasion'd                             │ │ │
 │  │  - Context-switch overhead                               │ │ │
 │  └───────────────┬───────────────────────┬──────────────────┘ │ │
 │                  │                       │                      │ │ │
@@ -358,19 +358,19 @@
 │                                                                │
 │  1. eBPF program loads into kernel                             │
 │  2. Verifier reads __license section                           │
-│  3. If license ≠ &quot;GPLv3&quot; (or &quot;GPL&quot;):                          │
+│  3. If license ≠ "GPLv3" (or "GPL"):                          │
 │     - Advanced helpers restricted                              │
-│     - Verifier error: &quot;license check failed&quot;                   │
+│     - Verifier error: "license check failed"                   │
 │     - Program may be rejected or limited                       │
-│  4. If license = &quot;GPLv3&quot;:                                     │
+│  4. If license = "GPLv3":                                     │
 │     - Full helper access granted                               │
 │     - Program loads successfully                               │
 │  5. GPL-compatible locks are enforced at load time             │
 │                                                                │
 ├──────────────────────────────────────────────────────────────┤
-│  License: &quot;GPLv3&quot; → 100% helper access                         │
-│  License: &quot;GPL&quot; → 100% helper access (legacy)                 │
-│  License: &quot;MIT/BSD/proprietary&quot; → Restricted helpers only    │
+│  License: "GPLv3" → 100% helper access                         │
+│  License: "GPL" → 100% helper access (legacy)                 │
+│  License: "MIT/BSD/proprietary" → Restricted helpers only    │
 │  License: None → Load denied                                   │
 └────────────────────────────────────────────────────────────────┘
 </code></pre>
@@ -426,7 +426,7 @@
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="c1">// build.rs - license section (CRITICAL)</span>
-<span class="fm">println!</span><span class="p">(</span><span class="s">&quot;cargo:rustc-link-arg-bpf=--license=GPLv3&quot;</span><span class="p">);</span>
+<span class="fm">println!</span><span class="p">(</span><span class="s">"cargo:rustc-link-arg-bpf=--license=GPLv3"</span><span class="p">);</span>
 </code></pre>
 </div>
 <p>Without this, the kernel verifier will either:
@@ -619,46 +619,46 @@
   <pre class="highlight-pre"><code><span class="c1"># Security validation checklist before deploying GhostRing</span>
 
 <span class="c1"># 1. License compliance</span>
-<span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;=== License Check ===&quot;</span>
-grep<span class="w"> </span>-r<span class="w"> </span><span class="s2">&quot;GPLv3&quot;</span><span class="w"> </span>/path/to/ghostring-ebpf/build.rs
-<span class="c1"># Must output: println!(&quot;cargo:rustc-link-arg-bpf=--license=GPLv3&quot;)</span>
+<span class="nb">echo</span><span class="w"> </span><span class="s2">"=== License Check ==="</span>
+grep<span class="w"> </span>-r<span class="w"> </span><span class="s2">"GPLv3"</span><span class="w"> </span>/path/to/ghostring-ebpf/build.rs
+<span class="c1"># Must output: println!("cargo:rustc-link-arg-bpf=--license=GPLv3")</span>
 
 <span class="c1"># 2. BTF availability</span>
-<span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;=== BTF Check ===&quot;</span>
+<span class="nb">echo</span><span class="w"> </span><span class="s2">"=== BTF Check ==="</span>
 ls<span class="w"> </span>-la<span class="w"> </span>/sys/kernel/btf/vmlinux
 <span class="c1"># Must exist and be readable</span>
 
 <span class="c1"># 3. Kernel version</span>
-<span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;=== Kernel Version ===&quot;</span>
+<span class="nb">echo</span><span class="w"> </span><span class="s2">"=== Kernel Version ==="</span>
 uname<span class="w"> </span>-r
 <span class="c1"># Must be 5.8+</span>
 
 <span class="c1"># 4. Rust toolchain</span>
-<span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;=== Toolchain Check ===&quot;</span>
+<span class="nb">echo</span><span class="w"> </span><span class="s2">"=== Toolchain Check ==="</span>
 rustup<span class="w"> </span>show
 <span class="c1"># Must be nightly with rust-src</span>
 
 <span class="c1"># 5. bpf-linker installed</span>
-<span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;=== bpf-linker Check ===&quot;</span>
+<span class="nb">echo</span><span class="w"> </span><span class="s2">"=== bpf-linker Check ==="</span>
 bpf-linker<span class="w"> </span>--version
 <span class="c1"># Should display version number</span>
 
 <span class="c1"># 6. eBPF program load test</span>
-<span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;=== Load Test ===&quot;</span>
+<span class="nb">echo</span><span class="w"> </span><span class="s2">"=== Load Test ==="</span>
 sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </span>run<span class="w"> </span>--release<span class="w"> </span><span class="m">2</span>&gt;<span class="p">&amp;</span><span class="m">1</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
 <span class="c1"># Should show daemon starting without license errors</span>
 
 <span class="c1"># 7. Permission checks</span>
-<span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;=== Permissions ===&quot;</span>
+<span class="nb">echo</span><span class="w"> </span><span class="s2">"=== Permissions ==="</span>
 id
 <span class="c1"># Must show uid 0 (root) or have CAP_SYS_ADMIN</span>
 
 <span class="c1"># 8. Map permissions</span>
-<span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;=== Map Check ===&quot;</span>
+<span class="nb">echo</span><span class="w"> </span><span class="s2">"=== Map Check ==="</span>
 sudo<span class="w"> </span>bpftool<span class="w"> </span>map<span class="w"> </span>show
 <span class="c1"># Should show ghostring maps</span>
 
-<span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;=== All Checks Passed ===&quot;</span>
+<span class="nb">echo</span><span class="w"> </span><span class="s2">"=== All Checks Passed ==="</span>
 </code></pre>
 </div>
 <h4 id="runtime-security-monitoring">Runtime Security Monitoring <a href="#runtime-security-monitoring" class="heading-anchor" aria-label="Permalink to Runtime Security Monitoring">#</a></h4>
@@ -684,22 +684,22 @@ sudo<span class="w"> </span>bpftool<span class="w"> </span>map<span class="w"> <
 
 <span class="w">    </span><span class="c1">// Check 2: Ring buffers healthy</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">ring_buffers_full</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="n">log</span><span class="p">::</span><span class="n">warn</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;Ring buffers approaching capacity&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log</span><span class="p">::</span><span class="n">warn</span><span class="o">!</span><span class="p">(</span><span class="s">"Ring buffers approaching capacity"</span><span class="p">);</span>
 <span class="w">    </span><span class="p">}</span>
 
 <span class="w">    </span><span class="c1">// Check 3: No verifier errors</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">has_verifier_errors</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="n">log</span><span class="p">::</span><span class="n">error</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;eBPF verifier errors detected&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log</span><span class="p">::</span><span class="n">error</span><span class="o">!</span><span class="p">(</span><span class="s">"eBPF verifier errors detected"</span><span class="p">);</span>
 <span class="w">    </span><span class="p">}</span>
 
 <span class="w">    </span><span class="c1">// Check 4: CPU online</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="o">!</span><span class="n">all_cpus_online</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="n">log</span><span class="p">::</span><span class="n">warn</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;Some CPUs offline, event coverage reduced&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log</span><span class="p">::</span><span class="n">warn</span><span class="o">!</span><span class="p">(</span><span class="s">"Some CPUs offline, event coverage reduced"</span><span class="p">);</span>
 <span class="w">    </span><span class="p">}</span>
 
 <span class="w">    </span><span class="c1">// Check 5: No suspicious configuration</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">suspicious_config_detected</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="n">log</span><span class="p">::</span><span class="n">warn</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;Potentially suspicious configuration&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log</span><span class="p">::</span><span class="n">warn</span><span class="o">!</span><span class="p">(</span><span class="s">"Potentially suspicious configuration"</span><span class="p">);</span>
 <span class="w">    </span><span class="p">}</span>
 
 <span class="w">    </span><span class="nb">Ok</span><span class="p">(())</span>

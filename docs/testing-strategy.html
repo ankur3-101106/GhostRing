@@ -55,7 +55,7 @@
           <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
           <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         </button>
-        <a href="https://github.com/ankur/ghostring" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
+        <a href="https://github.com/ankur3-101106/GhostRing" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
         </a>
       </div>
@@ -347,10 +347,10 @@
 <span class="w">    </span><span class="c1">// With path_extraction: 287 bytes</span>
 
 <span class="w">    </span><span class="c1">// Static assertions compile-time</span>
-<span class="w">    </span><span class="cp">#[cfg(feature = </span><span class="s">&quot;path_extraction&quot;</span><span class="cp">)]</span>
+<span class="w">    </span><span class="cp">#[cfg(feature = </span><span class="s">"path_extraction"</span><span class="cp">)]</span>
 <span class="w">    </span><span class="fm">assert_eq!</span><span class="p">(</span><span class="n">std</span><span class="p">::</span><span class="n">mem</span><span class="p">::</span><span class="n">size_of</span><span class="p">::</span><span class="o">&lt;</span><span class="n">FileEvent</span><span class="o">&gt;</span><span class="p">(),</span><span class="w"> </span><span class="mi">287</span><span class="p">);</span>
 
-<span class="w">    </span><span class="cp">#[cfg(not(feature = </span><span class="s">&quot;path_extraction&quot;</span><span class="cp">))]</span>
+<span class="w">    </span><span class="cp">#[cfg(not(feature = </span><span class="s">"path_extraction"</span><span class="cp">))]</span>
 <span class="w">    </span><span class="fm">assert_eq!</span><span class="p">(</span><span class="n">std</span><span class="p">::</span><span class="n">mem</span><span class="p">::</span><span class="n">size_of</span><span class="p">::</span><span class="o">&lt;</span><span class="n">FileEvent</span><span class="o">&gt;</span><span class="p">(),</span><span class="w"> </span><span class="mi">17</span><span class="p">);</span><span class="w"> </span><span class="c1">// minimal version</span>
 <span class="p">};</span>
 </code></pre>
@@ -377,7 +377,7 @@
 <span class="w">    </span><span class="c1">// These types must have predictable layouts</span>
 
 <span class="w">    </span><span class="c1">// Verify repr(C) is present (compile error if removed)</span>
-<span class="w">    </span><span class="c1">// This test ensures we haven&#39;t accidentally removed repr(C)</span>
+<span class="w">    </span><span class="c1">// This test ensures we haven't accidentally removed repr(C)</span>
 
 <span class="w">    </span><span class="c1">// Check that enum discriminants are predictable</span>
 <span class="w">    </span><span class="k">use</span><span class="w"> </span><span class="n">ghostring_common</span><span class="p">::</span><span class="n">EventType</span><span class="p">;</span>
@@ -407,7 +407,7 @@
 <span class="w">    </span><span class="fm">assert_eq!</span><span class="p">(</span><span class="n">MAX_COMM_LEN</span><span class="p">,</span><span class="w"> </span><span class="mi">16</span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// MAX_PATH_LEN depends on feature flags</span>
-<span class="w">    </span><span class="cp">#[cfg(feature = </span><span class="s">&quot;path_extraction&quot;</span><span class="cp">)]</span>
+<span class="w">    </span><span class="cp">#[cfg(feature = </span><span class="s">"path_extraction"</span><span class="cp">)]</span>
 <span class="w">    </span><span class="fm">assert_eq!</span><span class="p">(</span><span class="n">MAX_PATH_LEN</span><span class="p">,</span><span class="w"> </span><span class="mi">256</span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// Basic constant sanity checks</span>
@@ -440,35 +440,35 @@
 <span class="w">    </span><span class="c1">// 3. bpf-linker processed the ELF</span>
 <span class="w">    </span><span class="c1">// 4. __license section is present and correct</span>
 
-<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">output</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="p">::</span><span class="n">process</span><span class="p">::</span><span class="n">Command</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">&quot;cargo&quot;</span><span class="p">)</span>
-<span class="w">        </span><span class="p">.</span><span class="n">args</span><span class="p">(</span><span class="o">&amp;</span><span class="p">[</span><span class="s">&quot;build&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;--release&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;--package&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;ghostring-ebpf&quot;</span><span class="p">])</span>
-<span class="w">        </span><span class="p">.</span><span class="n">current_dir</span><span class="p">(</span><span class="s">&quot;/path/to/ghostring&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">output</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="p">::</span><span class="n">process</span><span class="p">::</span><span class="n">Command</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">"cargo"</span><span class="p">)</span>
+<span class="w">        </span><span class="p">.</span><span class="n">args</span><span class="p">(</span><span class="o">&amp;</span><span class="p">[</span><span class="s">"build"</span><span class="p">,</span><span class="w"> </span><span class="s">"--release"</span><span class="p">,</span><span class="w"> </span><span class="s">"--package"</span><span class="p">,</span><span class="w"> </span><span class="s">"ghostring-ebpf"</span><span class="p">])</span>
+<span class="w">        </span><span class="p">.</span><span class="n">current_dir</span><span class="p">(</span><span class="s">"/path/to/ghostring"</span><span class="p">)</span>
 <span class="w">        </span><span class="p">.</span><span class="n">output</span><span class="p">()</span>
-<span class="w">        </span><span class="p">.</span><span class="n">expect</span><span class="p">(</span><span class="s">&quot;Failed to build ghostring-ebpf&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="p">.</span><span class="n">expect</span><span class="p">(</span><span class="s">"Failed to build ghostring-ebpf"</span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// Check exit code</span>
 <span class="w">    </span><span class="fm">assert!</span><span class="p">(</span><span class="n">output</span><span class="p">.</span><span class="n">status</span><span class="p">.</span><span class="n">success</span><span class="p">(),</span><span class="w"> </span>
-<span class="w">        </span><span class="s">&quot;eBPF build failed: {}&quot;</span><span class="p">,</span><span class="w"> </span>
+<span class="w">        </span><span class="s">"eBPF build failed: {}"</span><span class="p">,</span><span class="w"> </span>
 <span class="w">        </span><span class="nb">String</span><span class="p">::</span><span class="n">from_utf8_lossy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">output</span><span class="p">.</span><span class="n">stderr</span><span class="p">));</span>
 
 <span class="w">    </span><span class="c1">// Check output binary exists</span>
-<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">binary_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;target/bpfel-unknown-none/release/ghostring_ebpf&quot;</span><span class="p">;</span>
+<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">binary_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"target/bpfel-unknown-none/release/ghostring_ebpf"</span><span class="p">;</span>
 <span class="w">    </span><span class="fm">assert!</span><span class="p">(</span>
 <span class="w">        </span><span class="n">std</span><span class="p">::</span><span class="n">path</span><span class="p">::</span><span class="n">Path</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="n">binary_path</span><span class="p">).</span><span class="n">exists</span><span class="p">(),</span>
-<span class="w">        </span><span class="s">&quot;eBPF binary not found at expected path&quot;</span>
+<span class="w">        </span><span class="s">"eBPF binary not found at expected path"</span>
 <span class="w">    </span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// Check __license section (via bpftool or readelf)</span>
-<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">license_output</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="p">::</span><span class="n">process</span><span class="p">::</span><span class="n">Command</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">&quot;readelf&quot;</span><span class="p">)</span>
-<span class="w">        </span><span class="p">.</span><span class="n">args</span><span class="p">(</span><span class="o">&amp;</span><span class="p">[</span><span class="s">&quot;-S&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">binary_path</span><span class="p">])</span>
+<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">license_output</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="p">::</span><span class="n">process</span><span class="p">::</span><span class="n">Command</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">"readelf"</span><span class="p">)</span>
+<span class="w">        </span><span class="p">.</span><span class="n">args</span><span class="p">(</span><span class="o">&amp;</span><span class="p">[</span><span class="s">"-S"</span><span class="p">,</span><span class="w"> </span><span class="n">binary_path</span><span class="p">])</span>
 <span class="w">        </span><span class="p">.</span><span class="n">output</span><span class="p">()</span>
-<span class="w">        </span><span class="p">.</span><span class="n">expect</span><span class="p">(</span><span class="s">&quot;Failed to read ELF sections&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="p">.</span><span class="n">expect</span><span class="p">(</span><span class="s">"Failed to read ELF sections"</span><span class="p">);</span>
 
 <span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">license_output_str</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">String</span><span class="p">::</span><span class="n">from_utf8_lossy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">output</span><span class="p">.</span><span class="n">status</span><span class="p">);</span>
 <span class="w">    </span><span class="fm">assert!</span><span class="p">(</span>
-<span class="w">        </span><span class="n">license_output_str</span><span class="p">.</span><span class="n">contains</span><span class="p">(</span><span class="s">&quot;GPLv3&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span>
-<span class="w">        </span><span class="nb">String</span><span class="p">::</span><span class="n">from_utf8_lossy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">license_output</span><span class="p">).</span><span class="n">contains</span><span class="p">(</span><span class="s">&quot;GPLv3&quot;</span><span class="p">),</span>
-<span class="w">        </span><span class="s">&quot;License section not GPLv3&quot;</span>
+<span class="w">        </span><span class="n">license_output_str</span><span class="p">.</span><span class="n">contains</span><span class="p">(</span><span class="s">"GPLv3"</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span>
+<span class="w">        </span><span class="nb">String</span><span class="p">::</span><span class="n">from_utf8_lossy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">license_output</span><span class="p">).</span><span class="n">contains</span><span class="p">(</span><span class="s">"GPLv3"</span><span class="p">),</span>
+<span class="w">        </span><span class="s">"License section not GPLv3"</span>
 <span class="w">    </span><span class="p">);</span>
 <span class="p">}</span>
 </code></pre>
@@ -497,7 +497,7 @@
 <span class="w">    </span><span class="c1">// 4. Register usage within limits</span>
 <span class="w">    </span><span class="c1">// 5. Stack depth within limits</span>
 
-<span class="w">    </span><span class="c1">// Since we can&#39;t run the kernel verifier in CI,</span>
+<span class="w">    </span><span class="c1">// Since we can't run the kernel verifier in CI,</span>
 <span class="w">    </span><span class="c1">// we check compile-time indicators:</span>
 
 <span class="w">    </span><span class="c1">// - All helper calls go through aya::helpers (verified signatures)</span>
@@ -507,12 +507,12 @@
 
 <span class="w">    </span><span class="c1">// CI check: ensure no_std is maintained</span>
 <span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">cargo_toml</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="p">::</span><span class="n">fs</span><span class="p">::</span><span class="n">read_to_string</span><span class="p">(</span>
-<span class="w">        </span><span class="s">&quot;/path/to/ghostring-ebpf/Cargo.toml&quot;</span>
-<span class="w">    </span><span class="p">).</span><span class="n">expect</span><span class="p">(</span><span class="s">&quot;Failed to read Cargo.toml&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="s">"/path/to/ghostring-ebpf/Cargo.toml"</span>
+<span class="w">    </span><span class="p">).</span><span class="n">expect</span><span class="p">(</span><span class="s">"Failed to read Cargo.toml"</span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// Verify no std dependency in ebpf crate</span>
-<span class="w">    </span><span class="fm">assert!</span><span class="p">(</span><span class="o">!</span><span class="n">cargo_toml</span><span class="p">.</span><span class="n">contains</span><span class="p">(</span><span class="s">&quot;std&quot;</span><span class="p">),</span><span class="w"> </span>
-<span class="w">        </span><span class="s">&quot;ghostring-ebpf should not depend on std&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="fm">assert!</span><span class="p">(</span><span class="o">!</span><span class="n">cargo_toml</span><span class="p">.</span><span class="n">contains</span><span class="p">(</span><span class="s">"std"</span><span class="p">),</span><span class="w"> </span>
+<span class="w">        </span><span class="s">"ghostring-ebpf should not depend on std"</span><span class="p">);</span>
 <span class="p">}</span>
 </code></pre>
 </div>
@@ -535,30 +535,30 @@
 <span class="w">    </span><span class="c1">// Verify BTF embedding:</span>
 
 <span class="w">    </span><span class="c1">// 1. Read ELF sections for .BTF, .BTF.ext</span>
-<span class="w">    </span><span class="c1">// 2. Verify __license section contains &quot;GPLv3&quot;</span>
+<span class="w">    </span><span class="c1">// 2. Verify __license section contains "GPLv3"</span>
 <span class="w">    </span><span class="c1">// 3. Check that struct field access uses Aya helpers</span>
 <span class="w">    </span><span class="c1">// 4. Ensure no hardcoded kernel offsets in eBPF source</span>
 
-<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">binary_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;/path/to/ghostring-ebpf/target/.../ghostring_ebpf&quot;</span><span class="p">;</span>
+<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">binary_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"/path/to/ghostring-ebpf/target/.../ghostring_ebpf"</span><span class="p">;</span>
 
 <span class="w">    </span><span class="c1">// Check BTF sections exist</span>
-<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">output</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="p">::</span><span class="n">process</span><span class="p">::</span><span class="n">Command</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">&quot;readelf&quot;</span><span class="p">)</span>
-<span class="w">        </span><span class="p">.</span><span class="n">args</span><span class="p">(</span><span class="o">&amp;</span><span class="p">[</span><span class="s">&quot;-S&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">binary_path</span><span class="p">])</span>
+<span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">output</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">std</span><span class="p">::</span><span class="n">process</span><span class="p">::</span><span class="n">Command</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">"readelf"</span><span class="p">)</span>
+<span class="w">        </span><span class="p">.</span><span class="n">args</span><span class="p">(</span><span class="o">&amp;</span><span class="p">[</span><span class="s">"-S"</span><span class="p">,</span><span class="w"> </span><span class="n">binary_path</span><span class="p">])</span>
 <span class="w">        </span><span class="p">.</span><span class="n">output</span><span class="p">()</span>
-<span class="w">        </span><span class="p">.</span><span class="n">expect</span><span class="p">(</span><span class="s">&quot;Failed to read ELF&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="p">.</span><span class="n">expect</span><span class="p">(</span><span class="s">"Failed to read ELF"</span><span class="p">);</span>
 
 <span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">output_str</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">String</span><span class="p">::</span><span class="n">from_utf8_lossy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">output</span><span class="p">.</span><span class="n">stdout</span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// Check for BTF sections</span>
 <span class="w">    </span><span class="fm">assert!</span><span class="p">(</span>
-<span class="w">        </span><span class="n">output_str</span><span class="p">.</span><span class="n">contains</span><span class="p">(</span><span class="s">&quot;.BTF&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">output_str</span><span class="p">.</span><span class="n">contains</span><span class="p">(</span><span class="s">&quot;.btf&quot;</span><span class="p">),</span>
-<span class="w">        </span><span class="s">&quot;BTF sections not found in eBPF binary&quot;</span>
+<span class="w">        </span><span class="n">output_str</span><span class="p">.</span><span class="n">contains</span><span class="p">(</span><span class="s">".BTF"</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">output_str</span><span class="p">.</span><span class="n">contains</span><span class="p">(</span><span class="s">".btf"</span><span class="p">),</span>
+<span class="w">        </span><span class="s">"BTF sections not found in eBPF binary"</span>
 <span class="w">    </span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// Check license section</span>
 <span class="w">    </span><span class="fm">assert!</span><span class="p">(</span>
-<span class="w">        </span><span class="n">output_str</span><span class="p">.</span><span class="n">contains</span><span class="p">(</span><span class="s">&quot;GPLv3&quot;</span><span class="p">),</span>
-<span class="w">        </span><span class="s">&quot;License section not GPLv3&quot;</span>
+<span class="w">        </span><span class="n">output_str</span><span class="p">.</span><span class="n">contains</span><span class="p">(</span><span class="s">"GPLv3"</span><span class="p">),</span>
+<span class="w">        </span><span class="s">"License section not GPLv3"</span>
 <span class="w">    </span><span class="p">);</span>
 <span class="p">}</span>
 </code></pre>
@@ -772,10 +772,10 @@
 <span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">elapsed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">start</span><span class="p">.</span><span class="n">elapsed</span><span class="p">();</span>
 <span class="w">    </span><span class="kd">let</span><span class="w"> </span><span class="n">avg_us</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">elapsed</span><span class="p">.</span><span class="n">as_micros</span><span class="p">()</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="kt">f64</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">iterations</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="kt">f64</span><span class="p">;</span>
 
-<span class="w">    </span><span class="n">log</span><span class="p">::</span><span class="n">info</span><span class="o">!</span><span class="p">(</span><span class="s">&quot;Average poll latency: {:.2} μs&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">avg_us</span><span class="p">);</span>
+<span class="w">    </span><span class="n">log</span><span class="p">::</span><span class="n">info</span><span class="o">!</span><span class="p">(</span><span class="s">"Average poll latency: {:.2} μs"</span><span class="p">,</span><span class="w"> </span><span class="n">avg_us</span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// Alert if latency regresses</span>
-<span class="w">    </span><span class="fm">assert!</span><span class="p">(</span><span class="n">avg_us</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">500.0</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Poll latency too high: {:.2} μs&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">avg_us</span><span class="p">);</span>
+<span class="w">    </span><span class="fm">assert!</span><span class="p">(</span><span class="n">avg_us</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">500.0</span><span class="p">,</span><span class="w"> </span><span class="s">"Poll latency too high: {:.2} μs"</span><span class="p">,</span><span class="w"> </span><span class="n">avg_us</span><span class="p">);</span>
 <span class="p">}</span>
 </code></pre>
 </div>
@@ -855,10 +855,10 @@
    Run any command: ls, cd, bash, etc.
 
    Expected: Daemon prints event output like:
-   &quot;execve: pid=1234 uid=0 comm=ls&quot;
+   "execve: pid=1234 uid=0 comm=ls"
 
 3. Verify event fields:
-   - pid matches the command&#39;s PID
+   - pid matches the command's PID
    - uid matches the user running the command
    - comm is the command name (may be truncated to 15 chars)
 
@@ -866,7 +866,7 @@
    Run multiple commands quickly
 
    Expected: Multiple event lines printed
-   No crashes or &quot;buffer overflow&quot; errors
+   No crashes or "buffer overflow" errors
 
 5. Check help options:
    cargo run --release -- --help
@@ -945,7 +945,7 @@
 [ ] cargo clippy --workspace -- -D warnings - no warnings
 [ ] cargo fmt --check --workspace - format OK
 [ ] All struct size invariants verified (40B Execve, 16B UidGid, etc.)
-[ ] __license section = &quot;GPLv3&quot; in all eBPF builds
+[ ] __license section = "GPLv3" in all eBPF builds
 [ ] .BTF sections present in eBPF ELF binaries
 [ ] GitHub Actions workflow passes on push/PR
 [ ] Manual test: sudo -E cargo run --release produces events

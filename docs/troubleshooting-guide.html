@@ -55,7 +55,7 @@
           <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
           <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         </button>
-        <a href="https://github.com/ankur/ghostring" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
+        <a href="https://github.com/ankur3-101106/GhostRing" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
         </a>
       </div>
@@ -430,7 +430,7 @@ bpf-linker<span class="w"> </span>--version
     </button>
   </div>
   <pre class="highlight-pre"><code>error: linking with `bpf-linker` failed: exit status: 1
-  = note: ERROR llvm: Not an int attribute (Producer: &#39;LLVM23.1.3-rust-1.101.0-nightly&#39; Reader: &#39;LLVM 22.1.8&#39;)
+  = note: ERROR llvm: Not an int attribute (Producer: 'LLVM23.1.3-rust-1.101.0-nightly' Reader: 'LLVM 22.1.8')
           Error: failure linking module core-...
 </code></pre>
 </div>
@@ -603,7 +603,7 @@ readelf<span class="w"> </span>-x<span class="w"> </span>.__license<span class="
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="c1">// In ghostring-ebpf/build.rs (CRITICAL)</span>
-<span class="fm">println!</span><span class="p">(</span><span class="s">&quot;cargo:rustc-link-arg-bpf=--license=GPLv3&quot;</span><span class="p">);</span>
+<span class="fm">println!</span><span class="p">(</span><span class="s">"cargo:rustc-link-arg-bpf=--license=GPLv3"</span><span class="p">);</span>
 </code></pre>
 </div>
 <p><strong>Verification</strong>:</p>
@@ -682,7 +682,7 @@ cargo<span class="w"> </span>build<span class="w"> </span>--release<span class="
 cargo<span class="w"> </span>install<span class="w"> </span>--force<span class="w"> </span>bpf-linker
 
 <span class="c1"># Check Cargo.toml has correct crate-type</span>
-<span class="c1"># Should have: crate-type = [&quot;cdylib&quot;]</span>
+<span class="c1"># Should have: crate-type = ["cdylib"]</span>
 
 <span class="c1"># Ensure no conflicting linker flags</span>
 <span class="c1"># Remove any manual -C linker flags that conflict</span>
@@ -724,7 +724,7 @@ cargo<span class="w"> </span>install<span class="w"> </span>--force<span class="
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="c1"># Check build.rs for duplicate license emissions</span>
-grep<span class="w"> </span>-n<span class="w"> </span><span class="s2">&quot;license&quot;</span><span class="w"> </span>ghostring-ebpf/build.rs
+grep<span class="w"> </span>-n<span class="w"> </span><span class="s2">"license"</span><span class="w"> </span>ghostring-ebpf/build.rs
 
 <span class="c1"># Should only have ONE license-related println</span>
 </code></pre>
@@ -745,11 +745,11 @@ grep<span class="w"> </span>-n<span class="w"> </span><span class="s2">&quot;lic
   <pre class="highlight-pre"><code><span class="c1">// build.rs - ensure only ONE license emission</span>
 <span class="k">fn</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="c1">// Single license emission - critical</span>
-<span class="w">    </span><span class="fm">println!</span><span class="p">(</span><span class="s">&quot;cargo:rustc-link-arg-bpf=--license=GPLv3&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="fm">println!</span><span class="p">(</span><span class="s">"cargo:rustc-link-arg-bpf=--license=GPLv3"</span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// Other emitters should be conditional/unique</span>
-<span class="w">    </span><span class="c1">// NOT: println!(&quot;cargo:rustc-link-arg-bpf=--license=GPLv3&quot;);  // duplicate!</span>
-<span class="w">    </span><span class="fm">println!</span><span class="p">(</span><span class="s">&quot;cargo:rustc-link-arg-bpf=--btf&quot;</span><span class="p">);</span><span class="w">  </span><span class="c1">// OK if separate</span>
+<span class="w">    </span><span class="c1">// NOT: println!("cargo:rustc-link-arg-bpf=--license=GPLv3");  // duplicate!</span>
+<span class="w">    </span><span class="fm">println!</span><span class="p">(</span><span class="s">"cargo:rustc-link-arg-bpf=--btf"</span><span class="p">);</span><span class="w">  </span><span class="c1">// OK if separate</span>
 <span class="p">}</span>
 </code></pre>
 </div>
@@ -796,7 +796,7 @@ grep<span class="w"> </span>-n<span class="w"> </span><span class="s2">&quot;lic
   <pre class="highlight-pre"><code><span class="c1"># Look at daemon startup output</span>
 sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </span>run<span class="w"> </span>--release<span class="w"> </span><span class="m">2</span>&gt;<span class="p">&amp;</span><span class="m">1</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
 
-<span class="c1"># Expected: &quot;GhostRing daemon starting&quot;, &quot; attaching eBPF programs&quot;</span>
+<span class="c1"># Expected: "GhostRing daemon starting", " attaching eBPF programs"</span>
 <span class="c1"># Unexpected: errors about license, verifier, attachment failures</span>
 </code></pre>
 </div>
@@ -813,7 +813,7 @@ sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </sp
       <span class="copy-text">Copy</span>
     </button>
   </div>
-  <pre class="highlight-pre"><code>dmesg<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s2">&quot;ghostring\|verifier\|eBPF\|probe&quot;</span>
+  <pre class="highlight-pre"><code>dmesg<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s2">"ghostring\|verifier\|eBPF\|probe"</span>
 
 <span class="c1"># Look for:</span>
 <span class="c1"># - verifier errors</span>
@@ -835,7 +835,7 @@ sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </sp
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="c1"># List available tracepoints</span>
-sudo<span class="w"> </span>bpftrace<span class="w"> </span>-l<span class="w"> </span><span class="s1">&#39;tracepoint:syscalls:sys_enter_execve&#39;</span>
+sudo<span class="w"> </span>bpftrace<span class="w"> </span>-l<span class="w"> </span><span class="s1">'tracepoint:syscalls:sys_enter_execve'</span>
 
 <span class="c1"># Or via perf</span>
 perf<span class="w"> </span>list<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>execve
@@ -959,9 +959,9 @@ sudo<span class="w"> </span>bpftool<span class="w"> </span>map<span class="w"> <
   </div>
   <pre class="highlight-pre"><code><span class="c1"># 1. Increase map max_entries in ghostring-ebpf source</span>
 <span class="c1"># static PERF_EVENTS: PerfEventArray = PerfEventArray::new(</span>
-<span class="c1">#     b&quot;exec_events\0&quot;.as_ptr() as *const c_char,</span>
+<span class="c1">#     b"exec_events\0".as_ptr() as *const c_char,</span>
 <span class="c1"># // );</span>
-//<span class="w"> </span><span class="c1"># Can adjust: PerfEventArray::new_with_max(b&quot;name\0&quot;.as_ptr(), 8192);</span>
+//<span class="w"> </span><span class="c1"># Can adjust: PerfEventArray::new_with_max(b"name\0".as_ptr(), 8192);</span>
 
 //<span class="w"> </span><span class="m">2</span>.<span class="w"> </span>Increase<span class="w"> </span>buffer<span class="w"> </span>sizes
 //<span class="w"> </span>In<span class="w"> </span>user<span class="w"> </span>daemon:<span class="w"> </span>adjust<span class="w"> </span>polling<span class="w"> </span>interval
@@ -1033,7 +1033,7 @@ id<span class="w"> </span>-a
 dmesg<span class="w"> </span><span class="p">|</span><span class="w"> </span>tail<span class="w"> </span>-20
 
 <span class="c1"># Check SELinux/AAPRM status</span>
-getenforcestatus<span class="w"> </span><span class="m">2</span>&gt;/dev/null<span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;SELinux not enabled&quot;</span>
+getenforcestatus<span class="w"> </span><span class="m">2</span>&gt;/dev/null<span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span><span class="s2">"SELinux not enabled"</span>
 </code></pre>
 </div>
 <p><strong>Fixes</strong>:</p>
@@ -1055,8 +1055,8 @@ sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </sp
 <span class="c1"># 2. Check if SELinux is blocking</span>
 setenforce<span class="w"> </span><span class="m">0</span><span class="w">  </span><span class="c1"># Set to permissive temporarily</span>
 
-<span class="c1"># 3. Verify kernel doesn&#39;t have eBPF restrictions</span>
-cat<span class="w"> </span>/sys/kernel/debug/tracing/core_image<span class="w"> </span><span class="m">2</span>&gt;/dev/null<span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;tracing available&quot;</span>
+<span class="c1"># 3. Verify kernel doesn't have eBPF restrictions</span>
+cat<span class="w"> </span>/sys/kernel/debug/tracing/core_image<span class="w"> </span><span class="m">2</span>&gt;/dev/null<span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span><span class="s2">"tracing available"</span>
 
 <span class="c1"># 4. For non-root development (not recommended for production):</span>
 <span class="c1">#    Set environment variable to allow some operations</span>
@@ -1102,7 +1102,7 @@ cat<span class="w"> </span>/sys/kernel/debug/tracing/core_image<span class="w"> 
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="c1"># List available tracepoints</span>
-sudo<span class="w"> </span>bpftrace<span class="w"> </span>-l<span class="w"> </span><span class="s1">&#39;tracepoint:syscalls:sys_enter_execve&#39;</span>
+sudo<span class="w"> </span>bpftrace<span class="w"> </span>-l<span class="w"> </span><span class="s1">'tracepoint:syscalls:sys_enter_execve'</span>
 
 <span class="c1"># Or check kernel has the probe</span>
 cat<span class="w"> </span>/sys/kernel/debug/tracepoints/syscalls/sys_enter_execve
@@ -1334,7 +1334,7 @@ tokio::task::yield_now<span class="o">()</span>.await<span class="p">;</span>
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="c1"># Check which struct changed</span>
-cargo<span class="w"> </span>build<span class="w"> </span>--release<span class="w"> </span>--workspace<span class="w"> </span><span class="m">2</span>&gt;<span class="p">&amp;</span><span class="m">1</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s2">&quot;size\|struct&quot;</span>
+cargo<span class="w"> </span>build<span class="w"> </span>--release<span class="w"> </span>--workspace<span class="w"> </span><span class="m">2</span>&gt;<span class="p">&amp;</span><span class="m">1</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s2">"size\|struct"</span>
 
 <span class="c1"># Or explicitly check</span>
 cargo<span class="w"> </span><span class="nb">test</span><span class="w"> </span>-p<span class="w"> </span>ghostring-common<span class="w"> </span>--<span class="w"> </span>test_struct_sizes
@@ -1424,16 +1424,16 @@ cargo<span class="w"> </span><span class="nb">test</span><span class="w"> </span
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="c1"># Check Cargo.toml features</span>
-grep<span class="w"> </span>-A<span class="w"> </span><span class="m">10</span><span class="w"> </span><span class="s1">&#39;\[features\]&#39;</span><span class="w"> </span>/path/to/ghostring/Cargo.toml
+grep<span class="w"> </span>-A<span class="w"> </span><span class="m">10</span><span class="w"> </span><span class="s1">'\[features\]'</span><span class="w"> </span>/path/to/ghostring/Cargo.toml
 
-<span class="c1"># Should include: json-export = [&quot;serde&quot;]</span>
+<span class="c1"># Should include: json-export = ["serde"]</span>
 
 <span class="c1"># Check CLI flag parsing</span>
 cargo<span class="w"> </span>run<span class="w"> </span>--release<span class="w"> </span>--<span class="w"> </span>--json<span class="w"> </span><span class="m">2</span>&gt;<span class="p">&amp;</span><span class="m">1</span>
 <span class="c1"># Should show JSON output if feature enabled</span>
 
 <span class="c1"># Check event struct serialization</span>
-grep<span class="w"> </span>-r<span class="w"> </span><span class="s2">&quot;serde&quot;</span><span class="w"> </span>/path/to/ghostring-ebpf/<span class="w"> </span>/path/to/ghostring-common/<span class="w"> </span>/path/to/ghostring/
+grep<span class="w"> </span>-r<span class="w"> </span><span class="s2">"serde"</span><span class="w"> </span>/path/to/ghostring-ebpf/<span class="w"> </span>/path/to/ghostring-common/<span class="w"> </span>/path/to/ghostring/
 </code></pre>
 </div>
 <p><strong>Fixes</strong>:</p>
@@ -1452,11 +1452,11 @@ grep<span class="w"> </span>-r<span class="w"> </span><span class="s2">&quot;ser
   <pre class="highlight-pre"><code><span class="c1">// 1. Enable feature in ghostring/Cargo.toml</span>
 <span class="p">#</span><span class="w"> </span><span class="n">ghostring</span><span class="o">/</span><span class="n">Cargo</span><span class="p">.</span><span class="n">toml</span>
 <span class="p">[</span><span class="n">features</span><span class="p">]</span>
-<span class="n">json</span><span class="o">-</span><span class="n">export</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s">&quot;serde&quot;</span><span class="p">]</span>
+<span class="n">json</span><span class="o">-</span><span class="n">export</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s">"serde"</span><span class="p">]</span>
 
 <span class="p">#</span><span class="w"> </span><span class="mf">2.</span><span class="w"> </span><span class="n">Add</span><span class="w"> </span><span class="n">serde</span><span class="w"> </span><span class="n">dependency</span>
 <span class="p">[</span><span class="n">dependencies</span><span class="p">]</span>
-<span class="n">serde</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;1.0&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">features</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s">&quot;derive&quot;</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
+<span class="n">serde</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"1.0"</span><span class="p">,</span><span class="w"> </span><span class="n">features</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s">"derive"</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
 
 <span class="c1">// 3. Implement Serialize for event structs</span>
 <span class="k">use</span><span class="w"> </span><span class="n">serde</span><span class="p">::</span><span class="n">Serialize</span><span class="p">;</span>
@@ -1538,7 +1538,7 @@ sudo<span class="w"> </span>cargo<span class="w"> </span>run<span class="w"> </s
 <span class="c1">// 5. In user space: add panic handler with proper logging</span>
 
 <span class="c1">// Custom panic handler (in ghostring/Cargo.toml):</span>
-<span class="p">[</span><span class="n">panic</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;custom_handler&quot;</span><span class="p">]</span>
+<span class="p">[</span><span class="n">panic</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"custom_handler"</span><span class="p">]</span>
 <span class="c1">// Or revert to default (abort) for production</span>
 </code></pre>
 </div>

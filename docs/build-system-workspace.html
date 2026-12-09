@@ -55,7 +55,7 @@
           <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
           <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         </button>
-        <a href="https://github.com/ankur/ghostring" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
+        <a href="https://github.com/ankur3-101106/GhostRing" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
         </a>
       </div>
@@ -290,12 +290,12 @@
 <span class="k">[workspace]</span>
 
 <span class="n">members</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span>
-<span class="w">    </span><span class="s2">&quot;ghostring-common&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="s2">&quot;ghostring-ebpf&quot;</span><span class="p">,</span><span class="w"> </span>
-<span class="w">    </span><span class="s2">&quot;ghostring&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="s2">"ghostring-common"</span><span class="p">,</span>
+<span class="w">    </span><span class="s2">"ghostring-ebpf"</span><span class="p">,</span><span class="w"> </span>
+<span class="w">    </span><span class="s2">"ghostring"</span><span class="p">,</span>
 <span class="p">]</span>
 
-<span class="n">resolve</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;lowest&quot;</span><span class="w">  </span><span class="err">//</span><span class="w"> </span><span class="n">or</span><span class="w"> </span><span class="s2">&quot;highest&quot;</span><span class="w"> </span><span class="n">depending</span><span class="w"> </span><span class="n">on</span><span class="w"> </span><span class="n">dependency</span><span class="w"> </span><span class="n">needs</span>
+<span class="n">resolve</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"lowest"</span><span class="w">  </span><span class="err">//</span><span class="w"> </span><span class="n">or</span><span class="w"> </span><span class="s2">"highest"</span><span class="w"> </span><span class="n">depending</span><span class="w"> </span><span class="n">on</span><span class="w"> </span><span class="n">dependency</span><span class="w"> </span><span class="n">needs</span>
 </code></pre>
 </div>
 <h3 id="member-crate-structure">Member Crate Structure <a href="#member-crate-structure" class="heading-anchor" aria-label="Permalink to Member Crate Structure">#</a></h3>
@@ -367,9 +367,9 @@
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="k">[package]</span>
-<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;ghostring-common&quot;</span>
-<span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0.1.0&quot;</span>
-<span class="n">crate-type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;cdylib&quot;</span><span class="p">]</span>
+<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"ghostring-common"</span>
+<span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.1.0"</span>
+<span class="n">crate-type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"cdylib"</span><span class="p">]</span>
 
 <span class="c1"># No dependencies - self-contained C-compatible types</span>
 <span class="c1"># No std, no external crates</span>
@@ -389,13 +389,13 @@
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="k">[package]</span>
-<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;ghostring-ebpf&quot;</span>
-<span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0.1.0&quot;</span>
-<span class="n">crate-type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;cdylib&quot;</span><span class="p">]</span>
+<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"ghostring-ebpf"</span>
+<span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.1.0"</span>
+<span class="n">crate-type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"cdylib"</span><span class="p">]</span>
 
 <span class="k">[dependencies]</span>
-<span class="n">aya</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0.5&quot;</span>
-<span class="n">aya-ebpf</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0.5&quot;</span>
+<span class="n">aya</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.5"</span>
+<span class="n">aya-ebpf</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.5"</span>
 <span class="c1"># bpf-linker is a standalone cargo utility, not a rust dep</span>
 </code></pre>
 </div>
@@ -413,21 +413,21 @@
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="k">[package]</span>
-<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;ghostring&quot;</span>
-<span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0.1.0&quot;</span>
-<span class="n">edition</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;2021&quot;</span>
+<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"ghostring"</span>
+<span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.1.0"</span>
+<span class="n">edition</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"2021"</span>
 
 <span class="k">[dependencies]</span>
-<span class="n">tokio</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">version</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">&quot;1.38&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">features</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;rt-multi-thread&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;macros&quot;</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
-<span class="n">aya</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0.5&quot;</span>
-<span class="n">aya-poll</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0.1&quot;</span>
-<span class="n">clap</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">version</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">&quot;4.0&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">features</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;derive&quot;</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
-<span class="n">tracing</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0.1.38&quot;</span>
-<span class="n">tracing-subscriber</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0.3.17&quot;</span>
+<span class="n">tokio</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">version</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">"1.38"</span><span class="p">,</span><span class="w"> </span><span class="n">features</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"rt-multi-thread"</span><span class="p">,</span><span class="w"> </span><span class="s2">"macros"</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
+<span class="n">aya</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.5"</span>
+<span class="n">aya-poll</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.1"</span>
+<span class="n">clap</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">version</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">"4.0"</span><span class="p">,</span><span class="w"> </span><span class="n">features</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"derive"</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
+<span class="n">tracing</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.1.38"</span>
+<span class="n">tracing-subscriber</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.3.17"</span>
 
 <span class="c1"># Optional features</span>
 <span class="k">[features]</span>
-<span class="n">json-export</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;serde&quot;</span><span class="p">]</span>
+<span class="n">json-export</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"serde"</span><span class="p">]</span>
 </code></pre>
 </div>
 <h2 id="build-commands-and-workflow">Build Commands and Workflow <a href="#build-commands-and-workflow" class="heading-anchor" aria-label="Permalink to Build Commands and Workflow">#</a></h2>
@@ -535,7 +535,7 @@ cargo<span class="w"> </span>build<span class="w"> </span>--release<span class="
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="c1"># Only rebuild changed crates</span>
-cargo<span class="w"> </span>build<span class="w"> </span>--release<span class="w">  </span><span class="c1"># From root, builds what&#39;s needed</span>
+cargo<span class="w"> </span>build<span class="w"> </span>--release<span class="w">  </span><span class="c1"># From root, builds what's needed</span>
 
 <span class="c1"># Force rebuild of specific crate</span>
 cargo<span class="w"> </span>build<span class="w"> </span>--release<span class="w"> </span>--package<span class="w"> </span>ghostring-ebpf
@@ -584,16 +584,16 @@ cargo<span class="w"> </span>clean<span class="w"> </span>--release<span class="
 <span class="w">    </span><span class="c1">// bpf-linker is invoked as a cargo subcommand, not a lib</span>
 
 <span class="w">    </span><span class="c1">// Emit BPF-specific metadata</span>
-<span class="w">    </span><span class="fm">println!</span><span class="p">(</span><span class="s">&quot;cargo:rustc-link-arg-bpf=--target=bpfel-unknown-none&quot;</span><span class="p">);</span>
-<span class="w">    </span><span class="fm">println!</span><span class="p">(</span><span class="s">&quot;cargo:rustc-link-arg-bpf=--tbdf=0x0000:00:00.0&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="fm">println!</span><span class="p">(</span><span class="s">"cargo:rustc-link-arg-bpf=--target=bpfel-unknown-none"</span><span class="p">);</span>
+<span class="w">    </span><span class="fm">println!</span><span class="p">(</span><span class="s">"cargo:rustc-link-arg-bpf=--tbdf=0x0000:00:00.0"</span><span class="p">);</span>
 
 <span class="w">    </span><span class="c1">// BTF embedding if available</span>
-<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">std</span><span class="p">::</span><span class="n">path</span><span class="p">::</span><span class="n">Path</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">&quot;/sys/kernel/btf/vmlinux&quot;</span><span class="p">).</span><span class="n">exists</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="fm">println!</span><span class="p">(</span><span class="s">&quot;cargo:rustc-link-arg-bpf=--btf&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">std</span><span class="p">::</span><span class="n">path</span><span class="p">::</span><span class="n">Path</span><span class="p">::</span><span class="n">new</span><span class="p">(</span><span class="s">"/sys/kernel/btf/vmlinux"</span><span class="p">).</span><span class="n">exists</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="fm">println!</span><span class="p">(</span><span class="s">"cargo:rustc-link-arg-bpf=--btf"</span><span class="p">);</span>
 <span class="w">    </span><span class="p">}</span>
 
 <span class="w">    </span><span class="c1">// License string - CRITICAL</span>
-<span class="w">    </span><span class="fm">println!</span><span class="p">(</span><span class="s">&quot;cargo:rustc-link-arg-bpf=--license=GPLv3&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="fm">println!</span><span class="p">(</span><span class="s">"cargo:rustc-link-arg-bpf=--license=GPLv3"</span><span class="p">);</span>
 <span class="p">}</span>
 </code></pre>
 </div>
@@ -645,15 +645,15 @@ cargo<span class="w"> </span>clean<span class="w"> </span>--release<span class="
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;targets&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;bpfel-unknown-none&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;architecture&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;bpf&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;object_format&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;elf&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;all_targets&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">&quot;bpfel-unknown-none&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">          </span><span class="nt">&quot;cpu&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;generic&quot;</span><span class="p">,</span>
-<span class="w">          </span><span class="nt">&quot;features&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;+mul&quot;</span><span class="p">,</span>
-<span class="w">          </span><span class="nt">&quot;max_cpu_count&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">  </span><span class="nt">"targets"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"bpfel-unknown-none"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"architecture"</span><span class="p">:</span><span class="w"> </span><span class="s2">"bpf"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"object_format"</span><span class="p">:</span><span class="w"> </span><span class="s2">"elf"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"all_targets"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"bpfel-unknown-none"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"cpu"</span><span class="p">:</span><span class="w"> </span><span class="s2">"generic"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"features"</span><span class="p">:</span><span class="w"> </span><span class="s2">"+mul"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"max_cpu_count"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
 <span class="w">        </span><span class="p">}</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
@@ -677,10 +677,10 @@ cargo<span class="w"> </span>clean<span class="w"> </span>--release<span class="
   <pre class="highlight-pre"><code><span class="c1"># ~/.cargo/config.toml or ghostring-ebpf/Cargo.toml</span>
 <span class="k">[target.bpfel-unknown-none]</span>
 <span class="n">rustflags</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span>
-<span class="w">    </span><span class="s2">&quot;--emit=obj&quot;</span><span class="p">,</span><span class="w">     </span><span class="c1"># Emit object file</span>
-<span class="w">    </span><span class="s2">&quot;--crate-type=cdylib&quot;</span><span class="p">,</span><span class="w">  </span><span class="c1"># CDLL-compatible</span>
-<span class="w">    </span><span class="s2">&quot;--divernone&quot;</span><span class="p">,</span><span class="w">    </span><span class="c1"># No standard library</span>
-<span class="w">    </span><span class="s2">&quot;-C&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;link-arg=-shared&quot;</span><span class="p">,</span><span class="w">  </span><span class="c1"># Linker options</span>
+<span class="w">    </span><span class="s2">"--emit=obj"</span><span class="p">,</span><span class="w">     </span><span class="c1"># Emit object file</span>
+<span class="w">    </span><span class="s2">"--crate-type=cdylib"</span><span class="p">,</span><span class="w">  </span><span class="c1"># CDLL-compatible</span>
+<span class="w">    </span><span class="s2">"--divernone"</span><span class="p">,</span><span class="w">    </span><span class="c1"># No standard library</span>
+<span class="w">    </span><span class="s2">"-C"</span><span class="p">,</span><span class="w"> </span><span class="s2">"link-arg=-shared"</span><span class="p">,</span><span class="w">  </span><span class="c1"># Linker options</span>
 <span class="p">]</span>
 </code></pre>
 </div>
@@ -769,7 +769,7 @@ cargo<span class="w"> </span>clean<span class="w"> </span>--release<span class="
 <span class="w">    </span>make<span class="w"> </span><span class="se">\</span>
 <span class="w">    </span>m4<span class="w"> </span><span class="se">\</span>
 <span class="w">    </span>#<span class="w"> </span>Rust<span class="w"> </span>toolchain
-<span class="w">    </span><span class="o">&amp;&amp;</span><span class="w"> </span>curl<span class="w"> </span>--proto<span class="w"> </span><span class="s1">&#39;=https&#39;</span><span class="w"> </span>--tlsv12<span class="w"> </span>-sSf<span class="w"> </span>https://sh.rustup.rs<span class="w"> </span><span class="p">|</span><span class="w"> </span>sh<span class="w"> </span>-s<span class="w"> </span>--<span class="w"> </span>-y<span class="w"> </span>--default-toolchain<span class="w"> </span>none<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="o">&amp;&amp;</span><span class="w"> </span>curl<span class="w"> </span>--proto<span class="w"> </span><span class="s1">'=https'</span><span class="w"> </span>--tlsv12<span class="w"> </span>-sSf<span class="w"> </span>https://sh.rustup.rs<span class="w"> </span><span class="p">|</span><span class="w"> </span>sh<span class="w"> </span>-s<span class="w"> </span>--<span class="w"> </span>-y<span class="w"> </span>--default-toolchain<span class="w"> </span>none<span class="w"> </span><span class="se">\</span>
 <span class="w">    </span><span class="o">&amp;&amp;</span><span class="w"> </span>/root/.cargo/bin/rustup<span class="w"> </span>toolchain<span class="w"> </span>install<span class="w"> </span>nightly<span class="w"> </span>--component<span class="w"> </span>rust-src<span class="w"> </span><span class="se">\</span>
 <span class="w">    </span><span class="o">&amp;&amp;</span><span class="w"> </span>/root/.cargo/bin/rustup<span class="w"> </span>default<span class="w"> </span>nightly<span class="w"> </span><span class="se">\</span>
 <span class="w">    </span>#<span class="w"> </span>bpf-linker
@@ -924,7 +924,7 @@ cargo<span class="w"> </span>build<span class="w"> </span>--frozen
   </div>
   <pre class="highlight-pre"><code><span class="c1"># ghostring-ebpf/Cargo.toml - release profile</span>
 <span class="k">[profile.release]</span>
-<span class="n">opt-level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;z&quot;</span><span class="w">        </span><span class="c1"># Aggressive optimization</span>
+<span class="n">opt-level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"z"</span><span class="w">        </span><span class="c1"># Aggressive optimization</span>
 <span class="n">lto</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="w">             </span><span class="c1"># Link-time optimization</span>
 <span class="n">codegen-units</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="w">      </span><span class="c1"># Single codegen unit (BPF target)</span>
 <span class="n">debug</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="w">              </span><span class="c1"># Keep some debug info</span>
@@ -947,12 +947,12 @@ cargo<span class="w"> </span>build<span class="w"> </span>--frozen
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="k">[profile.debug]</span>
-<span class="n">opt-level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0&quot;</span><span class="w">        </span><span class="c1"># No optimization</span>
+<span class="n">opt-level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0"</span><span class="w">        </span><span class="c1"># No optimization</span>
 <span class="n">lto</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span>
-<span class="n">codegen-units</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;auto&quot;</span>
+<span class="n">codegen-units</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"auto"</span>
 <span class="n">debug</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span><span class="w">              </span><span class="c1"># Full debug info</span>
 <span class="n">overflow-checks</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span>
-<span class="n">panic</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;abort&quot;</span>
+<span class="n">panic</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"abort"</span>
 </code></pre>
 </div>
 <h3 id="nightly-specific-features">Nightly-Specific Features <a href="#nightly-specific-features" class="heading-anchor" aria-label="Permalink to Nightly-Specific Features">#</a></h3>
@@ -975,7 +975,7 @@ cargo<span class="w"> </span>build<span class="w"> </span>--frozen
 
 <span class="c1"># simd nightly feature (if needed for future)</span>
 <span class="k">[features]</span>
-<span class="n">simd</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;core::simd&quot;</span><span class="p">]</span>
+<span class="n">simd</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"core::simd"</span><span class="p">]</span>
 </code></pre>
 </div>
 <h2 id="troubleshooting-build-issues">Troubleshooting Build Issues <a href="#troubleshooting-build-issues" class="heading-anchor" aria-label="Permalink to Troubleshooting Build Issues">#</a></h2>
@@ -1110,7 +1110,7 @@ sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </sp
 <span class="c1">#    - No truncation issues?</span>
 <span class="c1">#    - Buffer overflows?</span>
 
-<span class="c1"># 6. Commit: git add . &amp;&amp; git commit -m &quot;feat: new probe type&quot;</span>
+<span class="c1"># 6. Commit: git add . &amp;&amp; git commit -m "feat: new probe type"</span>
 </code></pre>
 </div>
 <h3 id="rapid-prototyping">Rapid Prototyping <a href="#rapid-prototyping" class="heading-anchor" aria-label="Permalink to Rapid Prototyping">#</a></h3>
@@ -1126,7 +1126,7 @@ sudo<span class="w"> </span>-E<span class="w"> </span>cargo<span class="w"> </sp
       <span class="copy-text">Copy</span>
     </button>
   </div>
-  <pre class="highlight-pre"><code><span class="c1"># Don&#39;t rebuild full release for each change</span>
+  <pre class="highlight-pre"><code><span class="c1"># Don't rebuild full release for each change</span>
 <span class="c1"># Use cargo check for syntax validation</span>
 cargo<span class="w"> </span>check<span class="w"> </span>--package<span class="w"> </span>ghostring-ebpf
 

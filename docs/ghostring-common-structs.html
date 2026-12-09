@@ -55,7 +55,7 @@
           <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
           <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         </button>
-        <a href="https://github.com/ankur/ghostring" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
+        <a href="https://github.com/ankur3-101106/GhostRing" target="_blank" rel="noopener noreferrer" class="nav-icon-btn github-btn" aria-label="GitHub Repository" title="GitHub">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
         </a>
       </div>
@@ -460,7 +460,7 @@
 <span class="w">    </span><span class="sd">/// - Copied from kernel register by eBPF program</span>
 <span class="w">    </span><span class="sd">/// - Null-padded if shorter than 16 bytes</span>
 <span class="w">    </span><span class="sd">/// - Truncated if longer than 15 chars + null</span>
-<span class="w">    </span><span class="cp">#[cfg_attr(not(feature = </span><span class="s">&quot;suppress_warnings&quot;</span><span class="cp">), deprecated = </span><span class="s">&quot;Use command[16] instead&quot;</span><span class="cp">)]</span>
+<span class="w">    </span><span class="cp">#[cfg_attr(not(feature = </span><span class="s">"suppress_warnings"</span><span class="cp">), deprecated = </span><span class="s">"Use command[16] instead"</span><span class="cp">)]</span>
 <span class="w">    </span><span class="k">pub</span><span class="w"> </span><span class="n">command</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="kt">u8</span><span class="p">;</span><span class="w"> </span><span class="mi">16</span><span class="p">],</span>
 <span class="p">}</span>
 </code></pre>
@@ -754,7 +754,7 @@
 <span class="p">};</span>
 
 <span class="c1">// Access fields</span>
-<span class="fm">println!</span><span class="p">(</span><span class="s">&quot; PID: {} CMD: {:?}&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">event</span><span class="p">.</span><span class="n">pid</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">event</span><span class="p">.</span><span class="n">command</span><span class="p">[</span><span class="o">..</span><span class="n">event</span><span class="p">.</span><span class="n">command</span><span class="p">.</span><span class="n">iter</span><span class="p">().</span><span class="n">position</span><span class="p">(</span><span class="o">|&amp;</span><span class="n">b</span><span class="o">|</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">).</span><span class="n">unwrap_or</span><span class="p">(</span><span class="mi">16</span><span class="p">)]);</span>
+<span class="fm">println!</span><span class="p">(</span><span class="s">" PID: {} CMD: {:?}"</span><span class="p">,</span><span class="w"> </span><span class="n">event</span><span class="p">.</span><span class="n">pid</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">event</span><span class="p">.</span><span class="n">command</span><span class="p">[</span><span class="o">..</span><span class="n">event</span><span class="p">.</span><span class="n">command</span><span class="p">.</span><span class="n">iter</span><span class="p">().</span><span class="n">position</span><span class="p">(</span><span class="o">|&amp;</span><span class="n">b</span><span class="o">|</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">).</span><span class="n">unwrap_or</span><span class="p">(</span><span class="mi">16</span><span class="p">)]);</span>
 </code></pre>
 </div>
 <p><strong>Safety Note</strong>: <code>read_unaligned</code> is safe here because:
@@ -777,9 +777,9 @@
   </div>
   <pre class="highlight-pre"><code><span class="c1"># ghostring-common/Cargo.toml</span>
 <span class="k">[package]</span>
-<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;ghostring-common&quot;</span>
-<span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0.1.0&quot;</span>
-<span class="n">crate-type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;cdylib&quot;</span><span class="p">]</span>
+<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"ghostring-common"</span>
+<span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.1.0"</span>
+<span class="n">crate-type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"cdylib"</span><span class="p">]</span>
 
 <span class="k">[dependencies]</span>
 <span class="c1"># No std dependencies - pure cdylib</span>
@@ -837,10 +837,10 @@
       <span class="copy-text">Copy</span>
     </button>
   </div>
-  <pre class="highlight-pre"><code><span class="c1"># Check struct sizes haven&#39;t changed unexpectedly</span>
+  <pre class="highlight-pre"><code><span class="c1"># Check struct sizes haven't changed unexpectedly</span>
 cargo<span class="w"> </span>bench<span class="w"> </span>--<span class="w"> </span>--init
 <span class="c1"># Or manually:</span>
-cargo<span class="w"> </span>rustc<span class="w"> </span>--release<span class="w"> </span>-v<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">&quot;size of ExecveEvent&quot;</span>
+cargo<span class="w"> </span>rustc<span class="w"> </span>--release<span class="w"> </span>-v<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">"size of ExecveEvent"</span>
 </code></pre>
 </div>
 <h2 id="roadmap-struct-extensions">Roadmap: Struct Extensions <a href="#roadmap-struct-extensions" class="heading-anchor" aria-label="Permalink to Roadmap: Struct Extensions">#</a></h2>
@@ -997,7 +997,7 @@ cargo<span class="w"> </span>build<span class="w"> </span>-p<span class="w"> </s
     </button>
   </div>
   <pre class="highlight-pre"><code><span class="sd">/// Deprecated field, use `new_field` instead</span>
-<span class="cp">#[deprecated(note = </span><span class="s">&quot;Use new_field for updated functionality&quot;</span><span class="cp">)]</span>
+<span class="cp">#[deprecated(note = </span><span class="s">"Use new_field for updated functionality"</span><span class="cp">)]</span>
 <span class="k">pub</span><span class="w"> </span><span class="n">old_field</span><span class="p">:</span><span class="w"> </span><span class="kt">u32</span><span class="p">,</span>
 
 <span class="sd">/// Replacement field</span>
